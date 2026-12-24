@@ -1,6 +1,6 @@
 # Nice to meet you. 👋🏾
 
-I'm Gabriel de Jesus, an AI Engineer and Software Engineer based between Amsterdam and Lisbon. Over the past 6+ years, I've built products for startups, agencies, and global brands, moving between interfaces, product features, custom tools, practical AI systems, automation, creative technology, and workflows that help teams move with less friction.
+I'm Gabriel de Jesus, an AI Engineer and Senior Software Engineer based between Amsterdam and Lisbon. Over the past 6+ years, I've built products for startups, agencies, and global brands, moving between interfaces, product features, custom tools, practical AI systems, automation, creative technology, and workflows that help teams move with less friction.
 
 ## A few things I've worked on
 
